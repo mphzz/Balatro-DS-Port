@@ -1,0 +1,8 @@
+# per-player files the game writes next to index.lua
+save.dat
+profile.dat
+memlog.txt
+# test output
+tests/shots/
+__pycache__/
+*.pyc
